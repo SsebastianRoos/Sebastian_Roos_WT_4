@@ -75,4 +75,22 @@ Binaire bestanden hebben geen regelverschil; — betekent niet van toepassing.
 Er een link komt
 
 </details>
+
+<details>
+<summary>27-11-2026 11:39:23 (UTC+01:00) | Run | SsebastianRoos | 1 gewijzigde bestanden (+2/−1)</summary>
+
+- **Uitgevoerd door:** SsebastianRoos
+- **Branch:** main
+- **Websitebestanden na deze actie:** 4
+- **Vorige opgeslagen versie:** [435924fb72d3e6ba54d3c59e3912424452fb7da3](https://github.com/SsebastianRoos/Sebastian_Roos_WT_4/commit/435924fb72d3e6ba54d3c59e3912424452fb7da3)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| index.html | Aangepast | 2 | 1 |
+
+**Verwachting voor Run**
+
+Er een foto komt
+
+</details>
 <!-- arhc-weblab:log:end -->
