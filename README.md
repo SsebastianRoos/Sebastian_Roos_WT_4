@@ -54,4 +54,25 @@ Geen websitebestanden gewijzigd.
 dat er een link komt
 
 </details>
+
+<details>
+<summary>27-11-2026 11:38:16 (UTC+01:00) | Run | SsebastianRoos | 2 gewijzigde bestanden (+1/−1; 1 binair)</summary>
+
+- **Uitgevoerd door:** SsebastianRoos
+- **Branch:** main
+- **Websitebestanden na deze actie:** 4
+- **Vorige opgeslagen versie:** [2adb8cf6a80c711387cb41e6911fa8fd8532b2b0](https://github.com/SsebastianRoos/Sebastian_Roos_WT_4/commit/2adb8cf6a80c711387cb41e6911fa8fd8532b2b0)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| index.html | Aangepast | 1 | 1 |
+| Link.jpeg | Nieuw (binair) | — | — |
+
+Binaire bestanden hebben geen regelverschil; — betekent niet van toepassing.
+
+**Verwachting voor Run**
+
+Er een link komt
+
+</details>
 <!-- arhc-weblab:log:end -->
